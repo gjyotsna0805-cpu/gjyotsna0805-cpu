@@ -3,23 +3,30 @@
 <!--                 JYOTSNA'S GITHUB PROFILE               -->
 <!-- ===================================================== -->
 
+
 <div align="center">
 
-# Hey there! I'm Jyotsna 👋
+<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:0D1117,50:161B22,100:1F6FEB&text=JYOTSNA&fontColor=58A6FF&fontSize=75&fontAlignY=45&desc=Developer%20%7C%20AI%20%26%20ML%20Enthusiast&descSize=20&descAlignY=65&animation=fadeIn" width="100%" alt="Jyotsna's Profile Banner"/>
 
-### B.Tech CSE (AI & ML) Student | Developer | Tech Community Leader
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+Projects+That+Matter;Learning+Data+Structures+%26+Algorithms;Growing+Through+Technology" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Computer+Science+Engineering+Student;Building+Projects+That+Matter;Exploring+Artificial+Intelligence;Learning+DSA+One+Step+at+a+Time" alt="Typing Introduction"/>
 
 <br/>
 
 <a href="https://github.com/jyotsna0805-cpu">
-<img src="https://komarev.com/ghpvc/?username=jyotsna0805-cpu&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+<img src="https://img.shields.io/badge/GitHub-jyotsna0805--cpu-161B22?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://github.com/jyotsna0805-cpu?tab=followers">
-<img src="https://img.shields.io/github/followers/jyotsna0805-cpu?label=Followers&style=social" alt="GitHub Followers"/>
+<a href="https://www.linkedin.com/in/g-jyotsna-78944b383/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
+<br/><br/>
+
+**Welcome to my digital workspace!**
+
+*Where curiosity meets code, and ideas become projects.*
 
 </div>
 
