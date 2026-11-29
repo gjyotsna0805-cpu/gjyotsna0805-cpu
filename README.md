@@ -1,7 +1,7 @@
 
-<!-- ========================================= -->
-<!--           JYOTSNA'S GITHUB PROFILE        -->
-<!-- ========================================= -->
+<!-- ===================================================== -->
+<!--                 JYOTSNA'S GITHUB PROFILE               -->
+<!-- ===================================================== -->
 
 <div align="center">
 
@@ -52,47 +52,55 @@
 </div>
 
 ---
+
+<!-- ABOUT ME -->
+
 ## 👩‍💻 About Me
 
 Hello! I'm **Jyotsna**, a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning.
 
 I enjoy exploring technology, developing practical applications, and continuously improving my problem-solving skills.
 
-- 🎓 B.Tech CSE (AI & ML)
+- 🎓 B.Tech CSE (AI & ML) student
 - 💻 Interested in Software Development and Artificial Intelligence
 - 🌱 Currently learning Data Structures & Algorithms
 - 🔬 Working on AI-based research and development
-- 🤝 Placement Committee President
+- 🤝 Placement Committee President at RIU
+- 🌐 Microsoft Student Ambassador
 - 👩‍💻 HackerRank Community Co-Lead
 - 🎯 Interested in Technical Teaching and knowledge sharing
 
 ---
 
+<!-- TECH STACK -->
+
 ## 🛠️ Tech Stack & Tools
 
 ### Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,c,js,html,css" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,c,js,html,css" alt="Programming Languages"/>
 </p>
 
 ### Frameworks & Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,vite" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,vite" alt="Frameworks and Development"/>
 </p>
 
 ### Tools & Platforms
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,azure,postman" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,azure,postman" alt="Tools and Platforms"/>
 </p>
 
 ---
 
+<!-- FEATURED PROJECTS -->
+
 ## 🚀 Featured Projects
 
-### 1. TetraBrains AI
+### 🧠 TetraBrains AI
 
 An AI-focused web application with a responsive frontend and backend integration.
 
@@ -103,7 +111,7 @@ An AI-focused web application with a responsive frontend and backend integration
 
 🔗 **[View Live Project](https://tetrabrains-ai.onrender.com)**
 
-### 2. PELAGIX 🌊
+### 🌊 PELAGIX
 
 **AI-Based Marine Debris and Seabed Anomaly Detection System**
 
@@ -114,7 +122,7 @@ A research and development project focused on detecting underwater marine debris
 - Exploring YOLO-based object detection.
 - Working on dataset research and annotation.
 
-### 3. Personal Developer Portfolio
+### 💻 Personal Developer Portfolio
 
 A personal portfolio website showcasing my development journey, technical skills, projects, and experience.
 
@@ -122,52 +130,75 @@ A personal portfolio website showcasing my development journey, technical skills
 - Responsive interface for desktop and mobile.
 - Project showcase and professional profile.
 
-### 4. Customer Service Queue Management
+### 📋 Customer Service Queue Management
 
 A software development project focused on organizing customer service queues and improving the service workflow.
 
 ---
 
+<!-- GITHUB STATISTICS -->
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=gjyotsna0805-cpu&show_icons=true&theme=github_dark&hide_border=true" width="48%" alt="GitHub Stats"/>
+<img
+  src="https://github-stats-extended.vercel.app/api?username=gjyotsna0805-cpu&show_icons=true&theme=github_dark&hide_border=true"
+  width="48%"
+  alt="GitHub Stats"
+/>
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=gjyotsna0805-cpu&layout=compact&theme=github_dark&hide_border=true" width="48%" alt="Top Languages"/>
+<img
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=gjyotsna0805-cpu&layout=compact&theme=github_dark&hide_border=true"
+  width="48%"
+  alt="Top Languages"
+/>
 
-<br/>
+<br/><br/>
 
-<img src="https://streak-stats.demolab.com/?user=gjyotsna0805-cpu&theme=github-dark-blue&hide_border=true" width="70%" alt="GitHub Streak"/>
+<img
+  src="https://streak-stats.demolab.com/?user=gjyotsna0805-cpu&theme=github-dark-blue&hide_border=true"
+  width="70%"
+  alt="GitHub Streak"
+/>
 
 </div>
 
+---
+
+<!-- CONTRIBUTION ACTIVITY -->
 
 ## 📈 GitHub Contribution Activity
 
 <div align="center">
 
-<a href="https://github.com/jyotsna0805-cpu">
-  <img
-    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=gjyotsna0805-cpu&theme=github-compact&hide_border=true&area=true"
-    width="100%"
-    alt="Jyotsna's GitHub Contribution Graph"
-  />
+<a href="https://github.com/gjyotsna0805-cpu">
+
+<img
+  src="https://github-readme-activity-graph.vercel.app/graph?username=gjyotsna0805-cpu&theme=github-compact&hide_border=true&area=true&custom_title=Jyotsna's%20Contribution%20Graph"
+  width="100%"
+  alt="Jyotsna's GitHub Contribution Graph"
+/>
+
 </a>
 
 </div>
 
-
 ---
+
+<!-- ACHIEVEMENTS -->
 
 ## 🏆 Achievements & Community
 
+- Microsoft Student Ambassador
 - Placement Committee President at RIU
 - HackerRank Community Co-Lead
+- Infinity Coders Community Lead
 - Active participant in technical events, student communities and research projects.
 
 ---
+
+<!-- CURRENT FOCUS -->
 
 ## 🎯 Currently Focusing On
 
@@ -180,21 +211,25 @@ A software development project focused on organizing customer service queues and
 
 ---
 
+<!-- CONNECT -->
+
 ## 🤝 Let's Connect
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/g-jyotsna-78944b383/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
-<a href="https://github.com/jyotsna0805-cpu">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/gjyotsna0805-cpu">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 </div>
 
 ---
+
+<!-- FOOTER -->
 
 <div align="center">
 
@@ -202,7 +237,10 @@ A software development project focused on organizing customer service queues and
 
 *Building my journey one commit at a time.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=100&section=footer" width="100%"/>
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=100&section=footer"
+  width="100%"
+  alt="Profile Footer"
+/>
 
 </div>
-
