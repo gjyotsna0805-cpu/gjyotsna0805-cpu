@@ -97,17 +97,16 @@ A software development project focused on organizing customer service queues and
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=jyotsna0805-cpu&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+<img src="https://github-stats-extended.vercel.app/api?username=jyotsna0805-cpu&show_icons=true&theme=github_dark&hide_border=true" width="48%" alt="GitHub Stats"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jyotsna0805-cpu&layout=compact&theme=github_dark&hide_border=true" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=jyotsna0805-cpu&layout=compact&theme=github_dark&hide_border=true" width="48%" alt="Top Languages"/>
 
-<br/><br/>
+<br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=jyotsna0805-cpu&theme=github-dark-blue&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=jyotsna0805-cpu&theme=github-dark-blue&hide_border=true" width="70%" alt="GitHub Streak"/>
 
 </div>
 
----
 
 ## 📈 Contribution Activity
 
