@@ -113,7 +113,7 @@ A software development project focused on organizing customer service queues and
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jyotsna0805-cpu&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=gjyotsna0805-cpu&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph"/>
 
 </div>
 
