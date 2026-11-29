@@ -9,6 +9,14 @@
 
 ### B.Tech CSE (AI & ML) Student | Developer | Tech Community Leader
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+Projects+That+Matter;Learning+Data+Structures+%26+Algorithms;Growing+Through+Technology" alt="Typing SVG" />
+
+<br/>
+
+<a href="https://github.com/jyotsna0805-cpu">
+<img src="https://komarev.com/ghpvc/?username=jyotsna0805-cpu&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+</a>
+
 <a href="https://github.com/jyotsna0805-cpu?tab=followers">
 <img src="https://img.shields.io/github/followers/jyotsna0805-cpu?label=Followers&style=social" alt="GitHub Followers"/>
 </a>
