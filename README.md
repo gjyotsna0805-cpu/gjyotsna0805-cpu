@@ -168,18 +168,17 @@ A software development project focused on organizing customer service queues and
 
 <!-- CONTRIBUTION ACTIVITY -->
 
+
 ## 📈 GitHub Contribution Activity
 
 <div align="center">
 
-<a href="https://github.com/gjyotsna0805-cpu">
-
-<img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=gjyotsna0805-cpu&theme=github-compact&hide_border=true&area=true&custom_title=Jyotsna's%20Contribution%20Graph"
-  width="100%"
-  alt="Jyotsna's GitHub Contribution Graph"
-/>
-
+<a href="https://github.com/jyotsna0805-cpu">
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=jyotsna0805-cpu&theme=github-compact&hide_border=true&area=true"
+    width="100%"
+    alt="Jyotsna's GitHub Contribution Graph"
+  />
 </a>
 
 </div>
