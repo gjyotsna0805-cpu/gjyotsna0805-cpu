@@ -1,16 +1,177 @@
-## Hi there 👋
 
-<!--
-**gjyotsna0805-cpu/gjyotsna0805-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- ===================================================== -->
+<!--                 JYOTSNA'S GITHUB PROFILE               -->
+<!-- ===================================================== -->
 
-Here are some ideas to get you started:
+<div align="center">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Hey there! I'm Jyotsna 👋
+
+### B.Tech CSE (AI & ML) Student | Developer | Tech Community Leader
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+Projects+That+Matter;Learning+Data+Structures+%26+Algorithms;Growing+Through+Technology" alt="Typing SVG" />
+
+<br/>
+
+<a href="https://github.com/jyotsna0805-cpu">
+<img src="https://komarev.com/ghpvc/?username=jyotsna0805-cpu&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+</a>
+
+<a href="https://github.com/jyotsna0805-cpu?tab=followers">
+<img src="https://img.shields.io/github/followers/jyotsna0805-cpu?label=Followers&style=social" alt="GitHub Followers"/>
+</a>
+
+</div>
+
+---
+
+## 👩‍💻 About Me
+
+Hello! I'm **Jyotsna**, a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning.
+
+I enjoy exploring technology, developing practical applications, and continuously improving my problem-solving skills.
+
+- 🎓 B.Tech CSE (AI & ML)
+- 💻 Interested in Software Development and Artificial Intelligence
+- 🌱 Currently learning Data Structures & Algorithms
+- 🔬 Working on AI-based research and development
+- 🤝 Placecom Committee President
+- 🌐 Microsoft Student Ambassador
+- 👩‍💻 HackerRank Community Co-Lead
+- 🎯 Interested in Technical Teaching and knowledge sharing
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,c,js,html,css" />
+</p>
+
+### Frameworks & Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,vite" />
+</p>
+
+### Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,azure,postman" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 1. TetraBrains AI
+
+An AI-focused web application with a responsive frontend and backend integration.
+
+- Built with HTML, CSS and JavaScript.
+- Backend powered by Node.js and Express.
+- MongoDB database integration.
+- Deployed using Render.
+
+🔗 **[View Live Project](https://tetrabrains-ai.onrender.com)**
+
+### 2. PELAGIX 🌊
+
+**AI-Based Marine Debris and Seabed Anomaly Detection System**
+
+A research and development project focused on detecting underwater marine debris and seabed anomalies using Side-Scan Sonar Imagery.
+
+- Exploring sonar image preprocessing and analysis.
+- Researching acoustic shadows and sonar noise.
+- Exploring YOLO-based object detection.
+- Working on dataset research and annotation.
+
+### 3. Personal Developer Portfolio
+
+A personal portfolio website showcasing my development journey, technical skills, projects, and experience.
+
+- Developed using React and Vite.
+- Responsive interface for desktop and mobile.
+- Project showcase and professional profile.
+
+### 4. Customer Service Queue Management
+
+A software development project focused on organizing customer service queues and improving the service workflow.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=jyotsna0805-cpu&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jyotsna0805-cpu&layout=compact&theme=github_dark&hide_border=true" />
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=jyotsna0805-cpu&theme=github-dark-blue&hide_border=true" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=jyotsna0805-cpu&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph"/>
+
+</div>
+
+---
+
+## 🏆 Achievements & Community
+
+- Microsoft Student Ambassador
+- Placecom Committee President at RIU
+- HackerRank Community Co-Lead
+- Infinity Coders Community Lead
+- Active participant in technical events, student communities and research projects.
+
+---
+
+## 🎯 Currently Focusing On
+
+- Strengthening Java and DSA fundamentals.
+- Practicing problem-solving and coding challenges.
+- Exploring AI and Machine Learning applications.
+- Developing full-stack projects.
+- Researching computer vision and sonar imagery.
+- Growing as a technical community leader.
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/g-jyotsna-78944b383/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/jyotsna0805-cpu">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ Keep Learning. Keep Building. Keep Growing.
+
+*Building my journey one commit at a time.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=100&section=footer" width="100%"/>
+
+</div>
+
