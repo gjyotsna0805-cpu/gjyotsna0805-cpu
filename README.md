@@ -76,17 +76,6 @@ An AI-focused web application with a responsive frontend and backend integration
 
 🔗 **[View Live Project](https://tetrabrains-ai.onrender.com)**
 
-### 2. PELAGIX 🌊
-
-**AI-Based Marine Debris and Seabed Anomaly Detection System**
-
-A research and development project focused on detecting underwater marine debris and seabed anomalies using Side-Scan Sonar Imagery.
-
-- Exploring sonar image preprocessing and analysis.
-- Researching acoustic shadows and sonar noise.
-- Exploring YOLO-based object detection.
-- Working on dataset research and annotation.
-
 ### 3. Personal Developer Portfolio
 
 A personal portfolio website showcasing my development journey, technical skills, projects, and experience.
@@ -134,8 +123,20 @@ A software development project focused on organizing customer service queues and
 
 ## 🏆 Achievements & Community
 
+-Finalist in international conference-SHAASHTRARTH 2026
+### Built PELAGIX 🌊
+
+**AI-Based Marine Debris and Seabed Anomaly Detection System**
+
+A research and development project focused on detecting underwater marine debris and seabed anomalies using Side-Scan Sonar Imagery.
+ Exploring sonar image preprocessing and analysis.
+ Researching acoustic shadows and sonar noise.
+ Exploring YOLO-based object detection.
+ Working on dataset research and annotation.
+
+  
 - Placement Committee President at RIU
-- HackerRank Community Co-Lead
+- Cloud Junction Campus Lead
 - Active participant in technical events, student communities and research projects.
 
 ---
