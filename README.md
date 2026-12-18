@@ -36,7 +36,7 @@ I enjoy exploring technology, developing practical applications, and continuousl
 - 🌱 Currently learning Data Structures & Algorithms
 - 🔬 Working on AI-based research and development
 - 🤝 Placement Committee President
-- 👩‍💻 HackerRank Community Co-Lead
+- 👩‍💻 Cloud-Junction Community Campus Lead
 - 🎯 Interested in Technical Teaching and knowledge sharing
 
 ---
