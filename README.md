@@ -13,14 +13,6 @@
 
 <br/>
 
-<a href="https://github.com/gjyotsna0805-cpu">
-<img src="https://komarev.com/ghpvc/?username=gjyotsna0805-cpu&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-</a>
-
-<a href="https://github.com/jyotsna0805-cpu?tab=followers">
-<img src="https://img.shields.io/github/followers/gjyotsna0805-cpu?label=Followers&style=social" alt="GitHub Followers"/>
-</a>
-
 </div>
 
 ---
