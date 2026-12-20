@@ -5,7 +5,7 @@
 
 <div align="center">
 
-# Hey there! I'm Jyotsna 👋
+# Hey ! I'm Jyotsna 👋
 
 ### B.Tech CSE (AI & ML) Student | Developer | Tech Community Leader
 
